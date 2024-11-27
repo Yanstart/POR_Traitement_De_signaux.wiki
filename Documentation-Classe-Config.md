@@ -1,4 +1,4 @@
-# Classe Config
+
 
 ## Description
 La classe `Config` gère les paramètres de configuration pour un système de suivi oculaire (eye tracking). Elle permet de configurer et vérifier tous les éléments nécessaires au traitement vidéo et à la visualisation du regard.
